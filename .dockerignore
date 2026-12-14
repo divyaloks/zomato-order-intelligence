@@ -1,0 +1,11 @@
+.git
+.venv
+venv
+__pycache__
+*.pyc
+logs/
+chroma_store/
+experiments/
+tests/
+reports/
+docs/

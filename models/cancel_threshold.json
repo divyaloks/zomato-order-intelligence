@@ -1,0 +1,6 @@
+{
+  "threshold": 0.59,
+  "selection": "minimum OOF cost on training only",
+  "false_negative_cost_inr": 120,
+  "false_positive_cost_inr": 15
+}

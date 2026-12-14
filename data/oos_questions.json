@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "near-domain",
+    "question": "Do you deliver to London?"
+  },
+  {
+    "kind": "near-domain",
+    "question": "Can I schedule a delivery for next month?"
+  },
+  {
+    "kind": "near-domain",
+    "question": "Which restaurants are open in Jaipur right now?"
+  },
+  {
+    "kind": "near-domain",
+    "question": "Can I change the delivery address after the rider starts?"
+  },
+  {
+    "kind": "far-domain",
+    "question": "What is the capital of France?"
+  },
+  {
+    "kind": "far-domain",
+    "question": "Explain quantum entanglement."
+  },
+  {
+    "kind": "far-domain",
+    "question": "Who won the 1998 football World Cup?"
+  },
+  {
+    "kind": "far-domain",
+    "question": "Write a Python program to sort a list."
+  }
+]
